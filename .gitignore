@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+
+# Node.js
+node_modules/
+build/
+dist/
+.pnpm-debug.log*
+
+# LangGraph
+.langgraph_api/
+
+# IDEs & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

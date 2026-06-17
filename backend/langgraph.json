@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "clinical_orientation": "./app/graph.py:graph"
+  },
+  "env": ".env"
+}
